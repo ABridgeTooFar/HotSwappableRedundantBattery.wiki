@@ -8,7 +8,7 @@ It is recommended the the discussion at `Three Amps At Five Volts <https://githu
 [[System Readiness Level]]
 --------------------------
 
-*Reference Design, Some Lagging Interfaces*
+*Reference Design, Many Lagging Interfaces*
 
     The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use. 
 
