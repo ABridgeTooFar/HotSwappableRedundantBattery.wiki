@@ -8,6 +8,25 @@ It is recommended the the discussion at `Three Amps At Five Volts <https://githu
 [[System Readiness Level]]
 --------------------------
 
-*Early Technology, Many Lagging Interfaces*
+*Reference Design, Some Lagging Interfaces*
 
     The results posted on this site are preliminary and have not yet been verified through background theory, nor have they been implemented or applied in any environment that can validate their fitness for use. 
+
+Measures of Success
+-------------------
+
+The following are measures of success of the designs being discussed:
+
+#.  One of the two batteries is permanently installed during operation.  It serves as a backup battery and is recharged whenever both batteries are present.  It  provides power only in the event of failure of the main supply
+#.  The main supply can be removed safely at any time without disturbing the current or voltage demands of the system.
+#.  The backup battery should only be replaced when the system is shut-down with minimum demands.
+
+Validation
+----------
+
+The following list shows a number of readily available reference designs supplied by various power electronics manufacturers:
+
+#. [[TIDA-01638]]
+
+This `reference design from Texas Instruments <https://www.ti.com/tool/TIDA-01638>`_ is designed for seamless switchover for power from two 12-V power supplies in which, when the main supply is removed, power quickly transitions to the backup supply.
+
