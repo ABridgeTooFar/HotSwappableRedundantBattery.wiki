@@ -1,0 +1,4 @@
+PMP40294
+==========
+
+The reference design is based on the BQ25703A for which an evaluation board, the [[BQ25703AEVM-732]] evaluation module is also available.
