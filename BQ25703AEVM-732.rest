@@ -1,4 +1,4 @@
 `BQ25703AEVM-732 <http://www.ti.com/tool/BQ25703AEVM-732>`__
 ===============
 
-The BQ25703AEVM-732 demonstrates the features of the BQ25703A Battery Management IC, which oversees the connection between mains, load and batteries in a typical application.  The BQ25703A allows a load to be powered by mains supply or battery, and also to receive additional power from the battery during periods of high current demand.
+The BQ25703AEVM-732 demonstrates the features of the BQ25703A Battery Management IC, which oversees the connection between mains, load and batteries in a typical application.  The BQ25703A allows a load to be powered by mains supply or battery or optionally both during periods of high current demand.
