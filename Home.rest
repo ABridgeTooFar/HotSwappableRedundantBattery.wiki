@@ -26,7 +26,7 @@ Validation
 
 The following list shows a number of readily available reference designs supplied by various power electronics manufacturers:
 
-#. [[TIDA-01638]] plus [[PMP40294]]
+#. [[TIDA-01638]] plus [[PMP40294]] or [[TIDA-00553]]
 
 The `TIDA-01638 reference design from Texas Instruments <https://www.ti.com/tool/TIDA-01638>`_ is designed for seamless switchover for power from two 12-V power supplies in which, when the main supply is removed, power quickly transitions to the backup supply.  In combination with the `PMP40294 reference design from Texas Instruments <https://www.ti.com/tool/PMP40294>`_, the power stream can be flowed bidirectionally in a single power stage, delivering 5/9/12/14.5/15/16/19/20V 3A from batteries to the port in reverse mode. 
 
